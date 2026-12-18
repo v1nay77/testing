@@ -1,6 +1,14 @@
 # LangChain Core
 langchain
 langchain-core
+langchain-text-splitters
+langchain-community
+
+# Document Loaders (WebBaseLoader)
+beautifulsoup4
+
+# Structured Output
+pydantic
 
 # OpenAI Integration
 langchain-openai
